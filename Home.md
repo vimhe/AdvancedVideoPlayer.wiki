@@ -2,9 +2,11 @@
 
 # How to run example project .
 
-1. Buy plugins " Advanced Video Player ", and Add to Project On Fab Library
+1. Buy plugins " Advanced Video Player ", and Add to My Library
 
-2. Open example map, and run
+2. Start the Epic launcher,Refresh Fab Library, find Advanced Video Player and add to project (your game project)
+
+3. Open example map, and run
 
 ![image](https://github.com/user-attachments/assets/dfa2479f-6731-4544-bfdc-0592b9e4ee72)
 
